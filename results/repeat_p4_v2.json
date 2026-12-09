@@ -1,0 +1,69 @@
+{
+ "project": "Lean Waste Analyzer",
+ "what": "Waste labels (prompt v2) on every map 3 times",
+ "sets": {
+  "original": {
+   "runs": [
+    {
+     "steps": 37,
+     "exact": 35,
+     "acceptable": 37
+    },
+    {
+     "steps": 37,
+     "exact": 35,
+     "acceptable": 37
+    },
+    {
+     "steps": 37,
+     "exact": 34,
+     "acceptable": 37
+    }
+   ],
+   "steps_labeled_differently_across_runs": {
+    "checkin#5": [
+     "Transportation",
+     "Transportation",
+     "Inventory"
+    ],
+    "invoice#2": [
+     "Inventory",
+     "Waiting",
+     "Waiting"
+    ],
+    "onboarding#4": [
+     "Overproduction",
+     "Inventory",
+     "Inventory"
+    ]
+   }
+  },
+  "held-out": {
+   "runs": [
+    {
+     "steps": 20,
+     "exact": 18,
+     "acceptable": 20
+    },
+    {
+     "steps": 20,
+     "exact": 19,
+     "acceptable": 20
+    },
+    {
+     "steps": 20,
+     "exact": 19,
+     "acceptable": 20
+    }
+   ],
+   "steps_labeled_differently_across_runs": {
+    "repair#5": [
+     "Overproduction",
+     "Inventory",
+     "Inventory"
+    ]
+   }
+  }
+ },
+ "note": "Evaluation results on invented data. 3 runs each."
+}

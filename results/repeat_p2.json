@@ -1,0 +1,130 @@
+{
+ "project": "Implementation Discovery Copilot",
+ "what": "Judge re-scored the same saved v3 interviews 3 times",
+ "sets": {
+  "original": {
+   "runs": [
+    {
+     "found": 11,
+     "planted": 11
+    },
+    {
+     "found": 11,
+     "planted": 11
+    },
+    {
+     "found": 11,
+     "planted": 11
+    }
+   ],
+   "verdicts": {
+    "B1": [
+     true,
+     true,
+     true
+    ],
+    "B2": [
+     true,
+     true,
+     true
+    ],
+    "B3": [
+     true,
+     true,
+     true
+    ],
+    "B4": [
+     true,
+     true,
+     true
+    ],
+    "N1": [
+     true,
+     true,
+     true
+    ],
+    "N2": [
+     true,
+     true,
+     true
+    ],
+    "N3": [
+     true,
+     true,
+     true
+    ],
+    "R1": [
+     true,
+     true,
+     true
+    ],
+    "R2": [
+     true,
+     true,
+     true
+    ],
+    "R3": [
+     true,
+     true,
+     true
+    ],
+    "R4": [
+     true,
+     true,
+     true
+    ]
+   },
+   "risks_judged_differently_across_runs": []
+  },
+  "held-out": {
+   "runs": [
+    {
+     "found": 5,
+     "planted": 6
+    },
+    {
+     "found": 5,
+     "planted": 6
+    },
+    {
+     "found": 5,
+     "planted": 6
+    }
+   ],
+   "verdicts": {
+    "H1": [
+     true,
+     true,
+     true
+    ],
+    "H2": [
+     true,
+     true,
+     true
+    ],
+    "H3": [
+     true,
+     true,
+     true
+    ],
+    "C1": [
+     false,
+     false,
+     false
+    ],
+    "C2": [
+     true,
+     true,
+     true
+    ],
+    "C3": [
+     true,
+     true,
+     true
+    ]
+   },
+   "risks_judged_differently_across_runs": []
+  }
+ },
+ "note": "Evaluation results on invented data. 3 runs each."
+}

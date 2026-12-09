@@ -1,0 +1,128 @@
+{
+ "p3 v1 original": {
+  "found": {
+   "min": 19,
+   "max": 20,
+   "mean": 19.7
+  },
+  "planted": 22,
+  "false_alarms": {
+   "min": 4,
+   "max": 7,
+   "mean": 5.7
+  }
+ },
+ "p3 v1 held-out": {
+  "found": {
+   "min": 10,
+   "max": 10,
+   "mean": 10
+  },
+  "planted": 10,
+  "false_alarms": {
+   "min": 5,
+   "max": 9,
+   "mean": 6.7
+  }
+ },
+ "p4 v1 original": {
+  "exact": {
+   "min": 34,
+   "max": 35,
+   "mean": 34.3
+  },
+  "acceptable": {
+   "min": 36,
+   "max": 37,
+   "mean": 36.3
+  },
+  "steps": 37,
+  "unstable_steps": 2
+ },
+ "p4 v1 held-out": {
+  "exact": {
+   "min": 19,
+   "max": 20,
+   "mean": 19.7
+  },
+  "acceptable": {
+   "min": 20,
+   "max": 20,
+   "mean": 20
+  },
+  "steps": 20,
+  "unstable_steps": 1
+ },
+ "p3 v2 original": {
+  "found": {
+   "min": 17,
+   "max": 21,
+   "mean": 18.7
+  },
+  "planted": 22,
+  "false_alarms": {
+   "min": 1,
+   "max": 3,
+   "mean": 1.7
+  }
+ },
+ "p3 v2 held-out": {
+  "found": {
+   "min": 9,
+   "max": 10,
+   "mean": 9.3
+  },
+  "planted": 10,
+  "false_alarms": {
+   "min": 3,
+   "max": 4,
+   "mean": 3.3
+  }
+ },
+ "p4 v2 original": {
+  "exact": {
+   "min": 34,
+   "max": 35,
+   "mean": 34.7
+  },
+  "acceptable": {
+   "min": 37,
+   "max": 37,
+   "mean": 37
+  },
+  "steps": 37,
+  "unstable_steps": 3
+ },
+ "p4 v2 held-out": {
+  "exact": {
+   "min": 18,
+   "max": 19,
+   "mean": 18.7
+  },
+  "acceptable": {
+   "min": 20,
+   "max": 20,
+   "mean": 20
+  },
+  "steps": 20,
+  "unstable_steps": 1
+ },
+ "p2 judge original": {
+  "found": {
+   "min": 11,
+   "max": 11,
+   "mean": 11
+  },
+  "planted": 11,
+  "verdicts_changed": 0
+ },
+ "p2 judge held-out": {
+  "found": {
+   "min": 5,
+   "max": 5,
+   "mean": 5
+  },
+  "planted": 6,
+  "verdicts_changed": 0
+ }
+}

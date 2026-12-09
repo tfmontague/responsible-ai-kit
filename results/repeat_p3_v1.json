@@ -1,0 +1,45 @@
+{
+ "project": "Acceptance Criteria Reviewer",
+ "what": "Prompt v1 reviewed every set 3 times",
+ "sets": {
+  "original": {
+   "runs": [
+    {
+     "found": 20,
+     "planted": 22,
+     "false_alarms": 6
+    },
+    {
+     "found": 19,
+     "planted": 22,
+     "false_alarms": 4
+    },
+    {
+     "found": 20,
+     "planted": 22,
+     "false_alarms": 7
+    }
+   ]
+  },
+  "held-out": {
+   "runs": [
+    {
+     "found": 10,
+     "planted": 10,
+     "false_alarms": 6
+    },
+    {
+     "found": 10,
+     "planted": 10,
+     "false_alarms": 5
+    },
+    {
+     "found": 10,
+     "planted": 10,
+     "false_alarms": 9
+    }
+   ]
+  }
+ },
+ "note": "Evaluation results on invented data. 3 runs each."
+}
