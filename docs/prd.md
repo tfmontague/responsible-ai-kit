@@ -41,7 +41,7 @@ AI features ship on the strength of a demo and one good evaluation run. The kit 
 | --- | --- | --- | --- | --- |
 | Priya | Product manager | Ship AI features she can defend | One good run looks like proof | Whether a version is better |
 | Sam | Security / compliance reviewer | Know what the AI does and where it fails | No standard documentation | Whether to approve a launch |
-| Dana | Customer's IT lead | Trust the vendor's AI claims | Claims without evidence | Whether to buy and roll out |
+| Olivia | Customer's IT lead | Trust the vendor's AI claims | Claims without evidence | Whether to buy and roll out |
 
 ## 6. User stories
 
@@ -49,7 +49,7 @@ AI features ship on the strength of a demo and one good evaluation run. The kit 
 - US-2. As Priya, I want the judge model checked by a person, so that its scores can be trusted. Priority: Must
 - US-3. As Sam, I want a model card per product, so that I can review intended use, limits and risks in one place. Priority: Must
 - US-4. As Priya, I want a reusable checklist, so that every AI feature is reviewed the same way. Priority: Should
-- US-5. As Dana, I want results with plain labels, so that I can tell evaluation results from real-world claims. Priority: Should
+- US-5. As Olivia, I want results with plain labels, so that I can tell evaluation results from real-world claims. Priority: Should
 
 ## 7. Decision record
 
@@ -98,7 +98,7 @@ Pages on the portfolio site: results, four model cards and the checklist, linked
 | Coverage | LLM product metrics reported with a range | 0 of 3 | 3 of 3 (done) |
 | Coverage | Products with a model card and checklist | 0 of 4 | 4 of 4 (done) |
 | Trust | Judge verdicts that change across 3 runs | Unknown | 0 (result: 0 of 17) |
-| Trust | Human agreement with the judge | Unknown | ≥ 90% (in progress) |
+| Trust | Human agreement with the judge | Unknown | ≥ 90% (result: 17 of 17) |
 
 ## 13. Experiment and rollout plan
 
@@ -127,7 +127,7 @@ Run the kit at every release of each product; add the checklist to the Decide an
 | --- | --- | --- |
 | Repeat runs and judge check | Ranges for 3 products; judge consistency | Dec 9, 2026 |
 | Cards, checklist, results pages | Published on the site | Dec 9, 2026 |
-| Human spot check | Agreement rate published | Dec 10, 2026 |
+| Human spot check | Agreement rate published (17 of 17) | Dec 10, 2026, done |
 
 ## 18. Iteration plan and log
 
